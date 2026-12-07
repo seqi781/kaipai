@@ -38,10 +38,10 @@ curl.exe -fL -o kaipai.tgz https://github.com/seqi781/kaipai/releases/latest/dow
 ## 第 3 步：装依赖
 
 ```bash
-npm ci --omit=dev
+npm ci --omit=dev --ignore-scripts
 ```
 
-`npm ci` 编译 `better-sqlite3` 失败时：macOS 装 `xcode-select --install`，Linux 装 `build-essential python3`，再重试。
+不用编译，也**不用装** Visual Studio、Xcode、build-essential 这些编译工具：数据库依赖（`better-sqlite3`）包里带了 Windows、macOS、Linux 现成的文件。看到 `node-gyp`、`Visual Studio`、「Desktop development with C++」之类的报错，是漏了 `--ignore-scripts`，删掉 `node_modules` 加上它重跑。
 
 ## 第 4 步：补环境
 

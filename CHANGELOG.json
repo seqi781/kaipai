@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.19.1",
+    "date": "2026-12-07",
+    "title": "Windows 上装依赖不用再装 Visual Studio",
+    "log": [
+      "装依赖不再编译：数据库那个依赖本来就带了 Windows、macOS、Linux 现成的文件，以前 npm 还是会去编译它，Windows 上没装 Visual Studio（C++ 编译工具）就装不上。现在照安装说明敲的命令、网页上点「更新」都不编译了，不用装 Visual Studio、Xcode 这些"
+    ]
+  },
+  {
     "version": "0.19.0",
     "date": "2026-12-06",
     "title": "插件：像 Claude Code 那样装插件；「开拍网站」页；技能加警告",

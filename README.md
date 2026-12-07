@@ -255,7 +255,7 @@ flowchart TB
 
 ```bash
 curl -fL https://github.com/seqi781/kaipai/releases/latest/download/kaipai.tgz | tar xz && cd kaipai
-npm ci --omit=dev        # 装依赖（程序已经构建好了）
+npm ci --omit=dev --ignore-scripts   # 装依赖（程序已经构建好了，不用编译）
 npm run doctor           # 检查电脑上缺什么、怎么补
 npm start                # 然后用浏览器打开 http://127.0.0.1:8781/setup
 ```
@@ -264,12 +264,12 @@ npm start                # 然后用浏览器打开 http://127.0.0.1:8781/setup
 
 - 工作台只在你自己的电脑上运行，别人访问不到。拍好的片子存在工作台目录的 `data/studio/` 里，不会自动删。
 - 花的是你自己账号的钱：写分镜、画图用你电脑上的 AI 助手的额度，视频按开拍 API 的价格扣（每段 10 秒），配音按阿里百炼计费。
-- 更新到新版本：有新版时网页右上角会弹通知，点「更新」自动换上，有片子在做会等它做完。也可以手动：到 [Releases](https://github.com/seqi781/kaipai/releases) 下载新的 `kaipai.tgz`，解开盖到原来的文件夹上（`data/`、`.env` 不在包里，不会被盖掉），再 `npm ci --omit=dev`，重新打开。
+- 更新到新版本：有新版时网页右上角会弹通知，点「更新」自动换上，有片子在做会等它做完。也可以手动：到 [Releases](https://github.com/seqi781/kaipai/releases) 下载新的 `kaipai.tgz`，解开盖到原来的文件夹上（`data/`、`.env` 不在包里，不会被盖掉），再 `npm ci --omit=dev --ignore-scripts`，重新打开。
 - **以前用 `git clone` 装的**（2026 年 12 月 4 日以前），**或者装的是 0.14.2**（这一版网页上的「更新」有毛病）：网页上的「更新」用不了。手动换一次就好：先停掉工作台，在工作台的文件夹里运行
 
   ```bash
   curl -fL https://github.com/seqi781/kaipai/releases/latest/download/kaipai.tgz | tar xz --strip-components=1
-  npm ci --omit=dev
+  npm ci --omit=dev --ignore-scripts
   npm start
   ```
 
