@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.19.2",
+    "date": "2026-12-07",
+    "title": "Windows 上能启动了",
+    "log": [
+      "修好 Windows 上一启动就退出的毛病（报 ERR_INVALID_FILE_URL_PATH）：安装包里写着打包那台电脑的目录，Windows 认不出来。现在 Windows、macOS、Linux 都按程序自己所在的文件夹找"
+    ]
+  },
+  {
     "version": "0.19.1",
     "date": "2026-12-07",
     "title": "Windows 上装依赖不用再装 Visual Studio",
